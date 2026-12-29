@@ -1,10 +1,16 @@
 # atlas-110-spectralprism
 
-Phase-vocoder spectral freeze turning audio snapshots into MIDI-playable polyphonic drones
+**Prism hold** · Freeze a sample and replay selected partials.
+
+![Atlas 110 Prism hold CLAP editor with Position, Tune, Spread and Motion controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [johnoestmannmusic/SpectralPrism](https://github.com/johnoestmannmusic/SpectralPrism) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Phase-vocoder spectral freeze turning audio snapshots into MIDI-playable polyphonic drones
 
 ## Download (Linux & macOS CLAP)
 
