@@ -1,6 +1,6 @@
 [package]
 name = "atlas-110-spectralprism"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Phase-vocoder spectral freeze turning audio snapshots into MIDI-playable polyphonic drones"
